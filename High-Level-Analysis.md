@@ -28,9 +28,10 @@ Family trackers are designated contacts assigned by a specific traveler that can
 ## Account Registration and Management - Solo Traveler, Safety Companion, Event Organizer
 
 
-## Manage Route Activity and Location Tracking - All Personas
+## Manage Route Activity - Solo Traveler, Safety Companion
 
 
+## Location Tracking - Family Tracker, Event Organizer, Emergency Support User
 Family Trackers can track a Solo Traveler's trip status and live location while on a trip if that Solo Traveler has chosen to share them.
 - As a family tracker, I want to be assigned as a designated contact for a solo traveler to their status with me
 - As a family tracker, I want to be able to view the solo traveler's trip status and live location in real time while the solo traveler is on their trip.
