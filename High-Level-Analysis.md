@@ -2,7 +2,7 @@ Project Requirements and User Personas
 
 # High-Level Context Diagram
 
-![](https://drive.google.com/file/d/1wQwGpvCItd16vPycVfz5JjVAKnSrQClS/)
+![](https://drive.google.com/file/d/1wQwGpvCItd16vPycVfz5JjVAKnSrQClS/view?usp=sharing)
 
 # User Personas
 
