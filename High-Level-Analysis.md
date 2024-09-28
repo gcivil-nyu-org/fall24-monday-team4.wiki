@@ -26,6 +26,10 @@ Family trackers are designated contacts assigned by a specific traveler that can
 # Epics
 
 ## Account Registration and Management - Solo Traveler, Safety Companion, Event Organizer
+Safety Companions can register and control their profiles through our web-based platform, where they can update personal details or change their passwords.
+- As a Safety Companion, I want to register on RoutePals, so I can offer my companionship services, ensuring solo travelers can invite me for shared trips.
+- As a Safety Companion, I want to edit my profile details and preferences to keep my availability and services up to date.
+- As a Safety Companion, I want to reset my password, so that I can regain access to my account if I forget my password or need to enhance my account’s security.
 
 
 ## Manage Route Activity - Solo Traveler, Safety Companion
