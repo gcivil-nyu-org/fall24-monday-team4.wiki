@@ -53,7 +53,8 @@ Family Trackers can track a Solo Traveler's trip status and live location while 
 
 
 ## Panic Button - Solo Traveler, Safety Companion
-
+Safety Companions can use a panic button integrated into our platform to immediately alert their designated Emergency Support and Family Tracker in case of an emergency. This ensures that both support networks are promptly informed and can respond quickly to the situation, enhancing the safety and security of the Safety Companions.
+- As a Safety Companion, I want to use a panic button to immediately alert my designated Emergency Support and Family Tracker in the event of an emergency, ensuring a rapid response and that both support networks are informed and able to act swiftly.
 
 ## Alerts and Notifications - Family Tracker, Emergency Support User
 Family Trackers are sent alerts and notifications from their connected Solo Traveler's account via text and/or email when certain events occur.
