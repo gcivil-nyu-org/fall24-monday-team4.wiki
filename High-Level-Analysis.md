@@ -50,6 +50,9 @@ Family Trackers can track a Solo Traveler's trip status and live location while 
 
 
 ## Route Pal Matching and Communication - Solo Traveler, Safety Companion, Event Organizer
+Safety Companions can review and respond to companion invitations from nearby Solo Travelers and engage in pre-trip chats through our platform. This feature allows Safety Companions to discuss and coordinate travel details, ensuring both parties are well-informed and agreeable to the arrangements before setting up a trip together. This enhances communication, safety, and satisfaction for both Safety Companions and Solo Travelers.
+- As a Safety Companion, I want to review and respond to companion invitations from nearby Solo Travelers, so I can decide whom to accompany based on my availability and preferences.
+- As a Safety Companion, I want to chat with Solo Travelers before accepting their invitation, so we can discuss and coordinate trip details to decide if we can set up a trip together.
 
 
 ## Panic Button - Solo Traveler, Safety Companion
