@@ -33,7 +33,7 @@ Safety Companions can register and control their profiles through our web-based 
 - As a Safety Companion, I want to edit my profile details and preferences to keep my availability and services up to date.
 - As a Safety Companion, I want to reset my password, so that I can regain access to my account if I forget my password or need to enhance my account’s security.
 - As a Safety Companion, I want to log in using Single Sign-On (SSO), so that I can quickly access my account without remembering another set of credentials.
-
+- As an event organizer, I want to create and manage my account, so I can set up events and add participants for smooth coordination.
 
 
 
@@ -49,12 +49,14 @@ Safety Companions can manage their route activities on our platform by sharing t
 Family Trackers can track a Solo Traveler's trip status and live location while on a trip if that Solo Traveler has chosen to share them.
 - As a family tracker, I want to be assigned as a designated contact for a solo traveler to their status with me
 - As a family tracker, I want to be able to view the solo traveler's trip status and live location in real time while the solo traveler is on their trip.
+- As an event organizer, I want to track the real-time location of event participants, so I can ensure their safety and coordinate activities effectively.
 
 
 ## Route Pal Matching and Communication - Solo Traveler, Safety Companion, Event Organizer
 Safety Companions can review and respond to companion invitations from nearby Solo Travelers and engage in pre-trip chats through our platform. This feature allows Safety Companions to discuss and coordinate travel details, ensuring both parties are well-informed and agreeable to the arrangements before setting up a trip together. This enhances communication, safety, and satisfaction for both Safety Companions and Solo Travelers.
 - As a Safety Companion, I want to review and respond to companion invitations from nearby Solo Travelers, so I can decide whom to accompany based on my availability and preferences.
 - As a Safety Companion, I want to chat with Solo Travelers before accepting their invitation, so we can discuss and coordinate trip details to decide if we can set up a trip together.
+- As an event organizer, I want to connect participants with travel companions (Route Pals) and facilitate in-app communication, so they can travel safely and stay informed throughout the event.
 
 
 ## Panic Button - Solo Traveler, Safety Companion
