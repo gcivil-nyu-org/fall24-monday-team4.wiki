@@ -1,8 +1,6 @@
-Project Requirements and User Personas
-
 # High-Level Context Diagram
 
-![Context_Diagram](https://github.com/user-attachments/assets/d503073e-c3b9-449d-addf-f9d620cfec39)
+![Context_Diagram drawio](https://github.com/user-attachments/assets/835ec07d-e41f-4c21-b920-59b3d2afdf19)
 
 # User Personas
 
