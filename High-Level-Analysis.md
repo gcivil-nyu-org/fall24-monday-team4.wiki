@@ -30,6 +30,9 @@ Safety Companions can register and control their profiles through our web-based 
 - As a Safety Companion, I want to register on RoutePals, so I can offer my companionship services, ensuring solo travelers can invite me for shared trips.
 - As a Safety Companion, I want to edit my profile details and preferences to keep my availability and services up to date.
 - As a Safety Companion, I want to reset my password, so that I can regain access to my account if I forget my password or need to enhance my account’s security.
+- As a Safety Companion, I want to log in using Single Sign-On (SSO), so that I can quickly access my account without remembering another set of credentials.
+
+
 
 
 ## Manage Route Activity - Solo Traveler, Safety Companion
