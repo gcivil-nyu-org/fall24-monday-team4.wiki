@@ -36,6 +36,11 @@ Safety Companions can register and control their profiles through our web-based 
 
 
 ## Manage Route Activity - Solo Traveler, Safety Companion
+Safety Companions can manage their route activities on our platform by sharing their location, which helps nearby solo travelers connect with them. They can view route suggestions and receive navigation assistance, including safety tips and crime reports when passing through high crime areas. Safety Companions also have the option to unassign themselves from trips to manage their availability effectively.
+- As a Safety Companion, I want to share my location, so that nearby solo travelers can find me and request my companionship.
+- As a Safety Companion, I want to view route suggestions and navigation to ensure I take the safest and most efficient paths.
+- As a Safety Companion, I want to receive safety tips and crime reports when passing through high crime areas, so I can be better prepared and inform solo travelers accordingly.
+- As a Safety Companion, I want the ability to unassign myself as a companion from a trip, so I can manage my availability and commitments effectively.
 
 
 ## Location Tracking - Family Tracker, Event Organizer, Emergency Support User
