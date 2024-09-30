@@ -31,7 +31,8 @@ Safety Companions can register and control their profiles through our web-based 
 - As an event organizer, I want to create and manage my account, so I can set up events and add participants for smooth coordination.
 
 
-Solo Travelers can set up and update their profiles and they can also link social media accounts to their RoutePals profile. Additionally, they can customize safety preferences to receive personalized safety recommendations during trips.
+Solo Travelers can create an account and can set up and update their profiles and they can also link social media accounts to their RoutePals profile. Additionally, they can customize safety preferences to receive personalized safety recommendations during trips.
+- As a Solo Traveler, I want to be able to create an account using a username, email, and password.
 - As a Solo Traveler, I want to set up and update my profile with my name, and travel preferences so that other users can view and verify my identity when connecting for shared travel.
 - As a Solo Traveler, I want to link my social media accounts to my RoutePals profile so that I can enhance trust and credibility when connecting with travel companions.
 - As a Solo Traveler, I want to set my safety preferences, such as preferred travel times, safe zones, and proximity alerts, so that I can receive tailored safety recommendations during my trips.
